@@ -1,0 +1,12 @@
+langchain
+langchain-community
+langchain-openai
+langchain-text-splitters
+pypdf
+faiss-cpu
+fastapi
+uvicorn
+streamlit
+requests
+python-dotenv
+rank_bm25

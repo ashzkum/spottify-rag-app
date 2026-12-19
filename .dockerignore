@@ -1,0 +1,13 @@
+venv/
+.venv/
+.git/
+.github/
+.vscode/
+__pycache__/
+**/__pycache__/
+*.pyc
+.env
+.env.*
+data/
+vector_store/
+.streamlit/secrets.toml
